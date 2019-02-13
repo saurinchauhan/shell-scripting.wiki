@@ -14,6 +14,14 @@ For the setup I need 3 systems.
 2. Remote server with public access (Let's assume it is accessible with reverse-ssh.com domain)
 3. A Laptop/PC with internet access
 
+You must have ssh service installed on all 3 systems.
+Now to enable reverse ssh on Linuxbox run below command,
+
+`ssh -N -R 7001:localhost:22 username@reverse-ssh.com`
+
+Explaination:
+-N 
+ 
 
 
 
