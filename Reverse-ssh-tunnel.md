@@ -15,7 +15,8 @@ For the setup I need 3 systems.
 3. A Laptop/PC with internet access
 
 You must have ssh service installed on all 3 systems.
-* Now to enable reverse ssh on Linuxbox run below command,
+
+Now to enable reverse ssh on Linuxbox run below command,
 
 `ssh -N -R 7001:localhost:22 username@reverse-ssh.com`
 
@@ -26,12 +27,12 @@ Explanation:
 
 username@reverse-ssh.com: Remote server's  username and it's public IP or domain name.
 
-* After executing above command the tunnel between linuxbox and remote server will be established.
-* To access the Linuxbox from outside you will have to first login to remote server via ssh or any other means, and after that you can ssh to the Linuxbox from the remote server.
-
+After executing above command the tunnel between linuxbox and remote server will be established.
+To access the Linuxbox from outside you will have to first login to remote server via ssh or any other means, and after that you can ssh to the Linuxbox from the remote server.
 
 
 References:
+
 [http://linuxcommand.org/lc3_man_pages/ssh1.html](http://linuxcommand.org/lc3_man_pages/ssh1.html)
 
 
