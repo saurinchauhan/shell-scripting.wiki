@@ -19,8 +19,18 @@ Now to enable reverse ssh on Linuxbox run below command,
 
 `ssh -N -R 7001:localhost:22 username@reverse-ssh.com`
 
-Explaination:
--N 
+Explanation:
+-N :- Do not execute a remote command.  This is useful for just for warding ports, In simple words if -N not used then after executing ssh command the CLI will directly login to remote server and remote server's CLI will be accessible.
+
+-R: Binds the desired port with host and host port "port:host:hostport" (here, 7001:localhost:22)
+
+username@reverse-ssh.com: Remote server's  username and it's public IP or domain name.
+
+
+References:
+[http://linuxcommand.org/lc3_man_pages/ssh1.html](http://linuxcommand.org/lc3_man_pages/ssh1.html)
+
+
  
 
 
